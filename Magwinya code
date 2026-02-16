@@ -1,0 +1,41 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    // We use 'int' because the instructions ask for integer values
+    int temp1, temp2, temp3;
+    int difference;
+
+    // --- STEP 1: First Temperature Reading ---
+    cout << "Enter the first temperature reading: ";
+    cin >> temp1;
+
+    // --- STEP 2: Second Temperature Reading ---
+    cout << "Enter the second temperature reading: ";
+    cin >> temp2;
+
+    // Calculate how much the heat changed between the first and second reading
+    difference = temp2 - temp1;
+
+    // Requirement: Check if the heat increased by more than 50 degrees
+    if (difference > 50) {
+        cout << "Reduce fryer heat before taking the third reading." << endl;
+    } 
+    // Requirement: Check if the heat increased by less than 10 degrees
+    else if (difference < 10) {
+        cout << "Increase the Fryer heat before taking the third reading." << endl;
+    }
+
+    // --- STEP 3: Third Temperature Reading ---
+    cout << "Enter the third temperature reading: ";
+    cin >> temp3;
+
+    // Requirement: Final check if the oil is between 150 and 190 degrees
+    if (temp3 >= 150 && temp3 <= 190) {
+        cout << "You may start frying the Magwinyas." << endl;
+    } else {
+        cout << "Oil is not ready for frying!" << endl;
+    }
+
+    return 0;
+}
